@@ -1,0 +1,2582 @@
+{
+ "camera": {
+  "w": 1460,
+  "h": 1840,
+  "cx": 482,
+  "cy": 802
+ },
+ "parameters": [
+  {
+   "pid": "ParamAngleX",
+   "minimum": -30,
+   "maximum": 30,
+   "default": 0,
+   "keys": [
+    -30,
+    0,
+    30
+   ]
+  },
+  {
+   "pid": "ParamAngleY",
+   "minimum": -30,
+   "maximum": 30,
+   "default": 0,
+   "keys": [
+    -30,
+    0,
+    30
+   ]
+  },
+  {
+   "pid": "ParamAngleZ",
+   "minimum": -20,
+   "maximum": 20,
+   "default": 0,
+   "keys": [
+    -20,
+    0,
+    20
+   ]
+  },
+  {
+   "pid": "ParamBodyAngleX",
+   "minimum": -10,
+   "maximum": 10,
+   "default": 0,
+   "keys": [
+    -10,
+    0,
+    10
+   ]
+  },
+  {
+   "pid": "ParamBodyAngleY",
+   "minimum": -10,
+   "maximum": 10,
+   "default": 0,
+   "keys": [
+    -10,
+    0,
+    10
+   ]
+  },
+  {
+   "pid": "ParamBodyAngleZ",
+   "minimum": -10,
+   "maximum": 10,
+   "default": 0,
+   "keys": [
+    -10,
+    0,
+    10
+   ]
+  },
+  {
+   "pid": "ParamBreath",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeBallX",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeBallY",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeBallForm",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamMouthOpenY",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    0.08,
+    0.35,
+    0.68,
+    1
+   ]
+  },
+  {
+   "pid": "ParamMouthForm",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamLipShape",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamCheek",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamCheekPuff",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamTears",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamStep",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamSkirt",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairAhoge",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamPose",
+   "minimum": 0,
+   "maximum": 12,
+   "default": 0,
+   "keys": [
+    0,
+    0.4999999701976776,
+    0.5,
+    1,
+    1.4999998807907104,
+    1.5,
+    2,
+    2.499999761581421,
+    2.5,
+    3,
+    3.499999761581421,
+    3.5,
+    4,
+    4.499999523162842,
+    4.5,
+    5,
+    5.499999523162842,
+    5.5,
+    6,
+    6.499999523162842,
+    6.5,
+    7,
+    7.499999523162842,
+    7.5,
+    8,
+    8.499999046325684,
+    8.5,
+    9,
+    9.499999046325684,
+    9.5,
+    10,
+    10.499999046325684,
+    10.5,
+    11,
+    11.499999046325684,
+    11.5,
+    12
+   ]
+  },
+  {
+   "pid": "ParamPoseLift",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamPoseSwing",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamAirFlow",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamTailSpread",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamTressR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamTressL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairAhogeBend",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamAhogeMood",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairCenter",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamFringeFlow",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamFringeLift",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeSpark",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeDew",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0.5,
+   "keys": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeFocus",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamPhones",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    0.5,
+    0.75,
+    0.7500000596046448,
+    0.86,
+    1
+   ]
+  },
+  {
+   "pid": "ParamNoteA",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    0.16,
+    0.47,
+    0.76,
+    1
+   ]
+  },
+  {
+   "pid": "ParamNoteB",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    0.16,
+    0.47,
+    0.76,
+    1
+   ]
+  },
+  {
+   "pid": "ParamDreamA",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    0.16,
+    0.47,
+    0.76,
+    1
+   ]
+  },
+  {
+   "pid": "ParamDreamB",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    0.16,
+    0.47,
+    0.76,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeROpen",
+   "minimum": 0,
+   "maximum": 1.32,
+   "default": 1,
+   "keys": [
+    0,
+    0.08,
+    0.32,
+    0.65,
+    1,
+    1.32
+   ]
+  },
+  {
+   "pid": "ParamEyeRSmile",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamBrowRY",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamBrowRAngle",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamLashR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamFeatherR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeRShape",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamBrowRForm",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairTailR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairWispR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairSideR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairFrontR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairBowR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairRibbonR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairTipR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairLoopR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairInnerR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairDragR",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeLOpen",
+   "minimum": 0,
+   "maximum": 1.32,
+   "default": 1,
+   "keys": [
+    0,
+    0.08,
+    0.32,
+    0.65,
+    1,
+    1.32
+   ]
+  },
+  {
+   "pid": "ParamEyeLSmile",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamBrowLY",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamBrowLAngle",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamLashL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamFeatherL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamEyeLShape",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamBrowLForm",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairTailL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairWispL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairSideL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairFrontL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairBowL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairRibbonL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairTipL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairLoopL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairInnerL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  },
+  {
+   "pid": "ParamHairDragL",
+   "minimum": -1,
+   "maximum": 1,
+   "default": 0,
+   "keys": [
+    -1,
+    0,
+    1
+   ]
+  }
+ ],
+ "warps": [
+  {
+   "name": "Torso",
+   "parent": null,
+   "rect": [
+    -250,
+    -240,
+    1214,
+    1670
+   ],
+   "nx": 9,
+   "ny": 26,
+   "params": [
+    "ParamBodyAngleX",
+    "ParamBodyAngleY",
+    "ParamBodyAngleZ",
+    "ParamBreath"
+   ],
+   "part": 0
+  },
+  {
+   "name": "Tilt",
+   "parent": "Torso",
+   "rect": [
+    -130,
+    -110,
+    1080,
+    920
+   ],
+   "nx": 4,
+   "ny": 5,
+   "params": [
+    "ParamAngleZ"
+   ],
+   "part": 1
+  },
+  {
+   "name": "Hair",
+   "parent": "Tilt",
+   "rect": [
+    162,
+    0,
+    800,
+    723
+   ],
+   "nx": 16,
+   "ny": 17,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY"
+   ],
+   "part": 2
+  },
+  {
+   "name": "Rear",
+   "parent": "Tilt",
+   "rect": [
+    -65,
+    155,
+    1035,
+    912
+   ],
+   "nx": 16,
+   "ny": 17,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY"
+   ],
+   "part": 3
+  },
+  {
+   "name": "Skin",
+   "parent": "Tilt",
+   "rect": [
+    259,
+    184,
+    729,
+    685
+   ],
+   "nx": 16,
+   "ny": 17,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY",
+    "ParamMouthOpenY",
+    "ParamCheekPuff"
+   ],
+   "part": 4
+  },
+  {
+   "name": "Ears",
+   "parent": "Tilt",
+   "rect": [
+    191,
+    389,
+    787,
+    620
+   ],
+   "nx": 16,
+   "ny": 17,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY"
+   ],
+   "part": 4
+  },
+  {
+   "name": "Features",
+   "parent": "Tilt",
+   "rect": [
+    223,
+    335,
+    740,
+    675
+   ],
+   "nx": 16,
+   "ny": 17,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY"
+   ],
+   "part": 4
+  },
+  {
+   "name": "Neck",
+   "parent": "Torso",
+   "rect": [
+    385,
+    542,
+    579,
+    756
+   ],
+   "nx": 4,
+   "ny": 8,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY",
+    "ParamAngleZ"
+   ],
+   "part": 5
+  },
+  {
+   "name": "Dress",
+   "parent": "Torso",
+   "rect": [
+    -45,
+    295,
+    1025,
+    1190
+   ],
+   "nx": 21,
+   "ny": 23,
+   "params": [
+    "ParamSkirt"
+   ],
+   "part": 6
+  },
+  {
+   "name": "LegR",
+   "parent": "Torso",
+   "rect": [
+    190,
+    980,
+    768,
+    1630
+   ],
+   "nx": 4,
+   "ny": 11,
+   "params": [
+    "ParamStep"
+   ],
+   "part": 7
+  },
+  {
+   "name": "LegL",
+   "parent": "Torso",
+   "rect": [
+    190,
+    980,
+    768,
+    1630
+   ],
+   "nx": 4,
+   "ny": 11,
+   "params": [
+    "ParamStep"
+   ],
+   "part": 7
+  },
+  {
+   "name": "SelectBase",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingBase",
+   "parent": "SelectBase",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectWave",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingWave",
+   "parent": "SelectWave",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing",
+    "ParamAngleX",
+    "ParamAngleZ"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectPeace",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingPeace",
+   "parent": "SelectPeace",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing",
+    "ParamAngleX",
+    "ParamAngleZ"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectCheer",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingCheer",
+   "parent": "SelectCheer",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectPoint",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingPoint",
+   "parent": "SelectPoint",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing",
+    "ParamAngleX",
+    "ParamAngleZ"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectShy",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingShy",
+   "parent": "SelectShy",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectPout",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingPout",
+   "parent": "SelectPout",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectSleep",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingSleep",
+   "parent": "SelectSleep",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectPhones",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "ContactPhones",
+   "parent": "SelectPhones",
+   "rect": [
+    -78,
+    303,
+    1045,
+    1199
+   ],
+   "nx": 31,
+   "ny": 32,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY",
+    "ParamAngleZ"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingPhones",
+   "parent": "ContactPhones",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectCuddle",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingCuddle",
+   "parent": "SelectCuddle",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectRub",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "ContactRub",
+   "parent": "SelectRub",
+   "rect": [
+    -78,
+    303,
+    1045,
+    1199
+   ],
+   "nx": 31,
+   "ny": 32,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY",
+    "ParamAngleZ"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingRub",
+   "parent": "ContactRub",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectCover",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "ContactCover",
+   "parent": "SelectCover",
+   "rect": [
+    -78,
+    303,
+    1045,
+    1199
+   ],
+   "nx": 31,
+   "ny": 32,
+   "params": [
+    "ParamAngleX",
+    "ParamAngleY",
+    "ParamAngleZ"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingCover",
+   "parent": "ContactCover",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "SelectStretch",
+   "parent": "Dress",
+   "rect": [
+    -127,
+    256,
+    1074,
+    1235
+   ],
+   "nx": 2,
+   "ny": 2,
+   "params": [
+    "ParamPose"
+   ],
+   "part": 8
+  },
+  {
+   "name": "DrawingStretch",
+   "parent": "SelectStretch",
+   "rect": [
+    -77,
+    311,
+    1040,
+    1197
+   ],
+   "nx": 38,
+   "ny": 35,
+   "params": [
+    "ParamPoseLift",
+    "ParamPoseSwing"
+   ],
+   "part": 8
+  },
+  {
+   "name": "LocksR",
+   "parent": "Rear",
+   "rect": [
+    -82,
+    302,
+    349,
+    937
+   ],
+   "nx": 10,
+   "ny": 18,
+   "params": [
+    "ParamHairTailR",
+    "ParamHairTipR"
+   ],
+   "part": 9
+  },
+  {
+   "name": "AirR",
+   "parent": "LocksR",
+   "rect": [
+    -82,
+    302,
+    349,
+    937
+   ],
+   "nx": 10,
+   "ny": 18,
+   "params": [
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamHairDragR"
+   ],
+   "part": 9
+  },
+  {
+   "name": "LocksL",
+   "parent": "Rear",
+   "rect": [
+    614,
+    302,
+    1053,
+    937
+   ],
+   "nx": 10,
+   "ny": 18,
+   "params": [
+    "ParamHairTailL",
+    "ParamHairTipL"
+   ],
+   "part": 10
+  },
+  {
+   "name": "AirL",
+   "parent": "LocksL",
+   "rect": [
+    614,
+    302,
+    1053,
+    937
+   ],
+   "nx": 10,
+   "ny": 18,
+   "params": [
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamHairDragL"
+   ],
+   "part": 10
+  },
+  {
+   "name": "LidsR",
+   "parent": "Features",
+   "rect": [
+    273,
+    421,
+    471,
+    615
+   ],
+   "nx": 14,
+   "ny": 10,
+   "params": [
+    "ParamEyeRShape",
+    "ParamEyeBallY"
+   ],
+   "part": 4
+  },
+  {
+   "name": "FocusR",
+   "parent": "Features",
+   "rect": [
+    273,
+    421,
+    471,
+    615
+   ],
+   "nx": 4,
+   "ny": 4,
+   "params": [
+    "ParamEyeFocus"
+   ],
+   "part": 4
+  },
+  {
+   "name": "LidsL",
+   "parent": "Features",
+   "rect": [
+    480,
+    421,
+    678,
+    615
+   ],
+   "nx": 14,
+   "ny": 10,
+   "params": [
+    "ParamEyeLShape",
+    "ParamEyeBallY"
+   ],
+   "part": 4
+  },
+  {
+   "name": "FocusL",
+   "parent": "Features",
+   "rect": [
+    480,
+    421,
+    678,
+    615
+   ],
+   "nx": 4,
+   "ny": 4,
+   "params": [
+    "ParamEyeFocus"
+   ],
+   "part": 4
+  }
+ ],
+ "art": [
+  {
+   "name": "LoopR",
+   "group": "TwinR",
+   "params": [
+    "ParamHairLoopR",
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamTressR"
+   ],
+   "parent": "AirR",
+   "mask": null
+  },
+  {
+   "name": "WispR",
+   "group": "TwinR",
+   "params": [
+    "ParamHairWispR",
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamTressR"
+   ],
+   "parent": "AirR",
+   "mask": null
+  },
+  {
+   "name": "TailR",
+   "group": "TwinR",
+   "params": [],
+   "parent": "AirR",
+   "mask": null
+  },
+  {
+   "name": "InnerR",
+   "group": "TwinR",
+   "params": [
+    "ParamHairInnerR",
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamTressR"
+   ],
+   "parent": "AirR",
+   "mask": null
+  },
+  {
+   "name": "RibbonR",
+   "group": "TwinR",
+   "params": [
+    "ParamHairBowR",
+    "ParamHairRibbonR",
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamTressR"
+   ],
+   "parent": "Rear",
+   "mask": null
+  },
+  {
+   "name": "BowR",
+   "group": "TwinR",
+   "params": [
+    "ParamHairBowR",
+    "ParamAirFlow",
+    "ParamTailSpread"
+   ],
+   "parent": "Rear",
+   "mask": null
+  },
+  {
+   "name": "LoopL",
+   "group": "TwinL",
+   "params": [
+    "ParamHairLoopL",
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamTressL"
+   ],
+   "parent": "AirL",
+   "mask": null
+  },
+  {
+   "name": "WispL",
+   "group": "TwinL",
+   "params": [
+    "ParamHairWispL",
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamTressL"
+   ],
+   "parent": "AirL",
+   "mask": null
+  },
+  {
+   "name": "TailL",
+   "group": "TwinL",
+   "params": [],
+   "parent": "AirL",
+   "mask": null
+  },
+  {
+   "name": "InnerL",
+   "group": "TwinL",
+   "params": [
+    "ParamHairInnerL",
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamTressL"
+   ],
+   "parent": "AirL",
+   "mask": null
+  },
+  {
+   "name": "RibbonL",
+   "group": "TwinL",
+   "params": [
+    "ParamHairBowL",
+    "ParamHairRibbonL",
+    "ParamAirFlow",
+    "ParamTailSpread",
+    "ParamTressL"
+   ],
+   "parent": "Rear",
+   "mask": null
+  },
+  {
+   "name": "BowL",
+   "group": "TwinL",
+   "params": [
+    "ParamHairBowL",
+    "ParamAirFlow",
+    "ParamTailSpread"
+   ],
+   "parent": "Rear",
+   "mask": null
+  },
+  {
+   "name": "LegR",
+   "group": "Legs",
+   "params": [],
+   "parent": "LegR",
+   "mask": null
+  },
+  {
+   "name": "LegL",
+   "group": "Legs",
+   "params": [],
+   "parent": "LegL",
+   "mask": null
+  },
+  {
+   "name": "Neck",
+   "group": "Neck",
+   "params": [],
+   "parent": "Neck",
+   "mask": null
+  },
+  {
+   "name": "Choker",
+   "group": "Neck",
+   "params": [],
+   "parent": "Neck",
+   "mask": null
+  },
+  {
+   "name": "EarR",
+   "group": "Face",
+   "params": [],
+   "parent": "Ears",
+   "mask": null
+  },
+  {
+   "name": "EarL",
+   "group": "Face",
+   "params": [],
+   "parent": "Ears",
+   "mask": null
+  },
+  {
+   "name": "Skin",
+   "group": "Face",
+   "params": [],
+   "parent": "Skin",
+   "mask": null
+  },
+  {
+   "name": "RougeR",
+   "group": "Face",
+   "params": [],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "FlushR",
+   "group": "Face",
+   "params": [
+    "ParamCheek"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "RougeL",
+   "group": "Face",
+   "params": [],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "FlushL",
+   "group": "Face",
+   "params": [
+    "ParamCheek"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "Nose",
+   "group": "Face",
+   "params": [],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "WhiteR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile"
+   ],
+   "parent": "LidsR",
+   "mask": null
+  },
+  {
+   "name": "IrisR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeROpen"
+   ],
+   "parent": "FocusR",
+   "mask": "WhiteR"
+  },
+  {
+   "name": "ReflectionR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeROpen",
+    "ParamEyeSpark"
+   ],
+   "parent": "FocusR",
+   "mask": "WhiteR"
+  },
+  {
+   "name": "PupilR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeROpen"
+   ],
+   "parent": "FocusR",
+   "mask": "WhiteR"
+  },
+  {
+   "name": "GlintR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeROpen",
+    "ParamEyeSpark"
+   ],
+   "parent": "FocusR",
+   "mask": "WhiteR"
+  },
+  {
+   "name": "PinlightR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeROpen",
+    "ParamEyeSpark"
+   ],
+   "parent": "FocusR",
+   "mask": "WhiteR"
+  },
+  {
+   "name": "WaterlineR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile",
+    "ParamEyeDew"
+   ],
+   "parent": "LidsR",
+   "mask": "WhiteR"
+  },
+  {
+   "name": "UnderlashR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile"
+   ],
+   "parent": "LidsR",
+   "mask": null
+  },
+  {
+   "name": "CanthusR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile"
+   ],
+   "parent": "LidsR",
+   "mask": null
+  },
+  {
+   "name": "LashR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile",
+    "ParamLashR",
+    "ParamFeatherR"
+   ],
+   "parent": "LidsR",
+   "mask": null
+  },
+  {
+   "name": "LashTipR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile",
+    "ParamLashR",
+    "ParamFeatherR"
+   ],
+   "parent": "LidsR",
+   "mask": null
+  },
+  {
+   "name": "FlickR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile",
+    "ParamLashR",
+    "ParamFeatherR"
+   ],
+   "parent": "LidsR",
+   "mask": null
+  },
+  {
+   "name": "CreaseR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile"
+   ],
+   "parent": "LidsR",
+   "mask": null
+  },
+  {
+   "name": "TearR",
+   "group": "EyeR",
+   "params": [
+    "ParamEyeROpen",
+    "ParamEyeRSmile",
+    "ParamTears"
+   ],
+   "parent": "LidsR",
+   "mask": null
+  },
+  {
+   "name": "WhiteL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile"
+   ],
+   "parent": "LidsL",
+   "mask": null
+  },
+  {
+   "name": "IrisL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeLOpen"
+   ],
+   "parent": "FocusL",
+   "mask": "WhiteL"
+  },
+  {
+   "name": "ReflectionL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeLOpen",
+    "ParamEyeSpark"
+   ],
+   "parent": "FocusL",
+   "mask": "WhiteL"
+  },
+  {
+   "name": "PupilL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeLOpen"
+   ],
+   "parent": "FocusL",
+   "mask": "WhiteL"
+  },
+  {
+   "name": "GlintL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeLOpen",
+    "ParamEyeSpark"
+   ],
+   "parent": "FocusL",
+   "mask": "WhiteL"
+  },
+  {
+   "name": "PinlightL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeBallX",
+    "ParamEyeBallY",
+    "ParamEyeBallForm",
+    "ParamEyeLOpen",
+    "ParamEyeSpark"
+   ],
+   "parent": "FocusL",
+   "mask": "WhiteL"
+  },
+  {
+   "name": "WaterlineL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile",
+    "ParamEyeDew"
+   ],
+   "parent": "LidsL",
+   "mask": "WhiteL"
+  },
+  {
+   "name": "UnderlashL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile"
+   ],
+   "parent": "LidsL",
+   "mask": null
+  },
+  {
+   "name": "CanthusL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile"
+   ],
+   "parent": "LidsL",
+   "mask": null
+  },
+  {
+   "name": "LashL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile",
+    "ParamLashL",
+    "ParamFeatherL"
+   ],
+   "parent": "LidsL",
+   "mask": null
+  },
+  {
+   "name": "LashTipL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile",
+    "ParamLashL",
+    "ParamFeatherL"
+   ],
+   "parent": "LidsL",
+   "mask": null
+  },
+  {
+   "name": "FlickL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile",
+    "ParamLashL",
+    "ParamFeatherL"
+   ],
+   "parent": "LidsL",
+   "mask": null
+  },
+  {
+   "name": "CreaseL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile"
+   ],
+   "parent": "LidsL",
+   "mask": null
+  },
+  {
+   "name": "TearL",
+   "group": "EyeL",
+   "params": [
+    "ParamEyeLOpen",
+    "ParamEyeLSmile",
+    "ParamTears"
+   ],
+   "parent": "LidsL",
+   "mask": null
+  },
+  {
+   "name": "Cavity",
+   "group": "Mouth",
+   "params": [
+    "ParamMouthOpenY",
+    "ParamMouthForm",
+    "ParamLipShape"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "Tongue",
+   "group": "Mouth",
+   "params": [
+    "ParamMouthOpenY",
+    "ParamMouthForm",
+    "ParamLipShape"
+   ],
+   "parent": "Features",
+   "mask": "Cavity"
+  },
+  {
+   "name": "Teeth",
+   "group": "Mouth",
+   "params": [
+    "ParamMouthOpenY",
+    "ParamMouthForm",
+    "ParamLipShape"
+   ],
+   "parent": "Features",
+   "mask": "Cavity"
+  },
+  {
+   "name": "LipBottom",
+   "group": "Mouth",
+   "params": [
+    "ParamMouthOpenY",
+    "ParamMouthForm",
+    "ParamLipShape"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "LipTop",
+   "group": "Mouth",
+   "params": [
+    "ParamMouthOpenY",
+    "ParamMouthForm",
+    "ParamLipShape"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "Closed",
+   "group": "Mouth",
+   "params": [
+    "ParamMouthOpenY",
+    "ParamMouthForm",
+    "ParamLipShape"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "Puff",
+   "group": "Mouth",
+   "params": [
+    "ParamCheekPuff"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "Crown",
+   "group": "Hair",
+   "params": [],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "FringeR",
+   "group": "Fringe",
+   "params": [
+    "ParamHairFrontR",
+    "ParamAirFlow",
+    "ParamFringeFlow",
+    "ParamFringeLift"
+   ],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "FringeL",
+   "group": "Fringe",
+   "params": [
+    "ParamHairFrontL",
+    "ParamAirFlow",
+    "ParamFringeFlow",
+    "ParamFringeLift"
+   ],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "CenterLock",
+   "group": "Fringe",
+   "params": [
+    "ParamHairCenter",
+    "ParamHairFrontL",
+    "ParamAirFlow",
+    "ParamFringeFlow",
+    "ParamFringeLift"
+   ],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "TempleR",
+   "group": "SideHair",
+   "params": [
+    "ParamHairSideR",
+    "ParamAirFlow",
+    "ParamFringeFlow",
+    "ParamFringeLift"
+   ],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "TempleL",
+   "group": "SideHair",
+   "params": [
+    "ParamHairSideL",
+    "ParamAirFlow",
+    "ParamFringeFlow",
+    "ParamFringeLift"
+   ],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "BrowR",
+   "group": "Brows",
+   "params": [
+    "ParamBrowRY",
+    "ParamBrowRAngle",
+    "ParamBrowRForm"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "BrowL",
+   "group": "Brows",
+   "params": [
+    "ParamBrowLY",
+    "ParamBrowLAngle",
+    "ParamBrowLForm"
+   ],
+   "parent": "Features",
+   "mask": null
+  },
+  {
+   "name": "Cross",
+   "group": "Ornaments",
+   "params": [
+    "ParamHairFrontL",
+    "ParamAirFlow",
+    "ParamFringeFlow",
+    "ParamFringeLift"
+   ],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "Heart",
+   "group": "Ornaments",
+   "params": [
+    "ParamHairFrontL",
+    "ParamAirFlow",
+    "ParamFringeFlow",
+    "ParamFringeLift"
+   ],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "Headset",
+   "group": "Music",
+   "params": [
+    "ParamPhones",
+    "ParamAngleX",
+    "ParamAngleY"
+   ],
+   "parent": "Tilt",
+   "mask": null
+  },
+  {
+   "name": "Curl",
+   "group": "Hair",
+   "params": [
+    "ParamHairAhoge",
+    "ParamHairAhogeBend",
+    "ParamAhogeMood",
+    "ParamAirFlow"
+   ],
+   "parent": "Hair",
+   "mask": null
+  },
+  {
+   "name": "PoseBase",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingBase",
+   "mask": null
+  },
+  {
+   "name": "PoseWave",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingWave",
+   "mask": null
+  },
+  {
+   "name": "PosePeace",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingPeace",
+   "mask": null
+  },
+  {
+   "name": "PoseCheer",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingCheer",
+   "mask": null
+  },
+  {
+   "name": "PosePoint",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingPoint",
+   "mask": null
+  },
+  {
+   "name": "PoseShy",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingShy",
+   "mask": null
+  },
+  {
+   "name": "PosePout",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingPout",
+   "mask": null
+  },
+  {
+   "name": "PoseSleep",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingSleep",
+   "mask": null
+  },
+  {
+   "name": "PosePhones",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingPhones",
+   "mask": null
+  },
+  {
+   "name": "PoseCuddle",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingCuddle",
+   "mask": null
+  },
+  {
+   "name": "PoseRub",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingRub",
+   "mask": null
+  },
+  {
+   "name": "PoseCover",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingCover",
+   "mask": null
+  },
+  {
+   "name": "PoseStretch",
+   "group": "Poses",
+   "params": [],
+   "parent": "DrawingStretch",
+   "mask": null
+  },
+  {
+   "name": "NoteA",
+   "group": "Signs",
+   "params": [
+    "ParamNoteA"
+   ],
+   "parent": "Torso",
+   "mask": null
+  },
+  {
+   "name": "NoteB",
+   "group": "Signs",
+   "params": [
+    "ParamNoteB"
+   ],
+   "parent": "Torso",
+   "mask": null
+  },
+  {
+   "name": "DreamA",
+   "group": "Signs",
+   "params": [
+    "ParamDreamA"
+   ],
+   "parent": "Torso",
+   "mask": null
+  },
+  {
+   "name": "DreamB",
+   "group": "Signs",
+   "params": [
+    "ParamDreamB"
+   ],
+   "parent": "Torso",
+   "mask": null
+  }
+ ]
+}

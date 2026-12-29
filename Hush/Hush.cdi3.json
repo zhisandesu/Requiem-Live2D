@@ -1,0 +1,463 @@
+{
+ "Version": 3,
+ "Parameters": [
+  {
+   "Id": "ParamAngleX",
+   "Name": "头部左右",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamAngleY",
+   "Name": "头部俯仰",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamAngleZ",
+   "Name": "头部倾斜",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBodyAngleX",
+   "Name": "身体转向",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBodyAngleY",
+   "Name": "身体起伏",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBodyAngleZ",
+   "Name": "身体重心",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBreath",
+   "Name": "呼吸",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeBallX",
+   "Name": "视线左右",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeBallY",
+   "Name": "视线上下",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeBallForm",
+   "Name": "瞳孔大小",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamMouthOpenY",
+   "Name": "嘴巴开合",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamMouthForm",
+   "Name": "嘴角",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamLipShape",
+   "Name": "圆唇与展唇",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamCheek",
+   "Name": "脸红",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamCheekPuff",
+   "Name": "鼓腮",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamTears",
+   "Name": "泪花",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamStep",
+   "Name": "提脚",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamSkirt",
+   "Name": "裙摆",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairAhoge",
+   "Name": "呆毛",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamPose",
+   "Name": "完整姿势",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamPoseLift",
+   "Name": "姿势起伏",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamPoseSwing",
+   "Name": "姿势轻摆",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamAirFlow",
+   "Name": "柔风方向",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamTailSpread",
+   "Name": "双尾开合",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamTressR",
+   "Name": "右细发回摆",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamTressL",
+   "Name": "左细发回摆",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairAhogeBend",
+   "Name": "呆毛回弹",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamAhogeMood",
+   "Name": "呆毛情绪",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairCenter",
+   "Name": "中央碎发",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamFringeFlow",
+   "Name": "额发回摆",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamFringeLift",
+   "Name": "额发轻扬",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeSpark",
+   "Name": "眼神光",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeDew",
+   "Name": "湿润亮边",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeFocus",
+   "Name": "近看与远望",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamPhones",
+   "Name": "戴耳机",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamNoteA",
+   "Name": "右侧音符",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamNoteB",
+   "Name": "左侧音符",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamDreamA",
+   "Name": "小睡符号",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamDreamB",
+   "Name": "熟睡符号",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeROpen",
+   "Name": "右眼开合",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeRSmile",
+   "Name": "右眼笑意",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBrowRY",
+   "Name": "右眉高度",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBrowRAngle",
+   "Name": "右眉角度",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamLashR",
+   "Name": "右睫毛轻颤",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamFeatherR",
+   "Name": "右睫毛余摆",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeRShape",
+   "Name": "右眼尾神态",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBrowRForm",
+   "Name": "右眉弧度",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairTailR",
+   "Name": "右马尾",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairWispR",
+   "Name": "右外发丝",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairSideR",
+   "Name": "右鬓发",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairFrontR",
+   "Name": "右刘海",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairBowR",
+   "Name": "右发结",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairRibbonR",
+   "Name": "右垂带",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairTipR",
+   "Name": "右发梢",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairLoopR",
+   "Name": "右后侧细发",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairInnerR",
+   "Name": "右内翘发",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairDragR",
+   "Name": "右发梢余摆",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeLOpen",
+   "Name": "左眼开合",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeLSmile",
+   "Name": "左眼笑意",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBrowLY",
+   "Name": "左眉高度",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBrowLAngle",
+   "Name": "左眉角度",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamLashL",
+   "Name": "左睫毛轻颤",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamFeatherL",
+   "Name": "左睫毛余摆",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamEyeLShape",
+   "Name": "左眼尾神态",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamBrowLForm",
+   "Name": "左眉弧度",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairTailL",
+   "Name": "左马尾",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairWispL",
+   "Name": "左外发丝",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairSideL",
+   "Name": "左鬓发",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairFrontL",
+   "Name": "左刘海",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairBowL",
+   "Name": "左发结",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairRibbonL",
+   "Name": "左垂带",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairTipL",
+   "Name": "左发梢",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairLoopL",
+   "Name": "左后侧细发",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairInnerL",
+   "Name": "左内翘发",
+   "GroupId": ""
+  },
+  {
+   "Id": "ParamHairDragL",
+   "Name": "左发梢余摆",
+   "GroupId": ""
+  }
+ ],
+ "ParameterGroups": [],
+ "Parts": [
+  {
+   "Id": "PartBody",
+   "Name": "Body"
+  },
+  {
+   "Id": "PartHead",
+   "Name": "Head"
+  },
+  {
+   "Id": "PartHair",
+   "Name": "Hair"
+  },
+  {
+   "Id": "PartTwin",
+   "Name": "Twin"
+  },
+  {
+   "Id": "PartFace",
+   "Name": "Face"
+  },
+  {
+   "Id": "PartNeck",
+   "Name": "Neck"
+  },
+  {
+   "Id": "PartDress",
+   "Name": "Dress"
+  },
+  {
+   "Id": "PartLegs",
+   "Name": "Legs"
+  },
+  {
+   "Id": "PartPoses",
+   "Name": "Poses"
+  },
+  {
+   "Id": "PartTwinR",
+   "Name": "TwinR"
+  },
+  {
+   "Id": "PartTwinL",
+   "Name": "TwinL"
+  },
+  {
+   "Id": "PartEyeR",
+   "Name": "EyeR"
+  },
+  {
+   "Id": "PartEyeL",
+   "Name": "EyeL"
+  },
+  {
+   "Id": "PartMouth",
+   "Name": "Mouth"
+  },
+  {
+   "Id": "PartFringe",
+   "Name": "Fringe"
+  },
+  {
+   "Id": "PartSideHair",
+   "Name": "SideHair"
+  },
+  {
+   "Id": "PartBrows",
+   "Name": "Brows"
+  },
+  {
+   "Id": "PartOrnaments",
+   "Name": "Ornaments"
+  },
+  {
+   "Id": "PartMusic",
+   "Name": "Music"
+  },
+  {
+   "Id": "PartSigns",
+   "Name": "Signs"
+  }
+ ]
+}
